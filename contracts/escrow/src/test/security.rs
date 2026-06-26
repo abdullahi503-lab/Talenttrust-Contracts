@@ -1,11 +1,9 @@
-use super::{create_contract, default_milestones, generated_participants, register_client, total_milestone_amount};
-use crate::{EscrowError, ReleaseAuthorization};
-use soroban_sdk::{testutils::Address as _, vec, Env, Vec};
-#[allow(unused_imports)]
 use super::{
     assert_contract_error, complete_contract, create_contract, default_milestones,
     generated_participants, register_client, total_milestone_amount,
 };
+use crate::{EscrowError, ReleaseAuthorization};
+use soroban_sdk::{testutils::Address as _, vec, Env, Vec};
 
 #[test]
 fn create_rejects_same_participants() {
